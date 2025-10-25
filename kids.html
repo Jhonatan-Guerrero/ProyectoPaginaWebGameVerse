@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kids & Chill · GameVerse</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.10/dist/tailwind.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body
+    class="bg-[var(--porcelain)] text-[var(--ink)] dark:bg-[#0e0f1a] dark:text-white"
+  >
+    <header
+      class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[#1B1B3A]/95 dark:bg-[#0e0f1a]/80 shadow-lg border-b border-[var(--fuchsia)]/20"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <a
+            href="index.html"
+            class="flex items-center gap-2 group transition-transform hover:scale-105"
+          >
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/3408/3408599.png"
+              alt="logo"
+              class="w-8 h-8 drop-shadow-[0_0_6px_var(--fuchsia)] group-hover:drop-shadow-[0_0_10px_var(--orange)] transition"
+            />
+            <span
+              class="text-2xl font-extrabold bg-gradient-to-r from-[var(--fuchsia)] to-[var(--orange)] bg-clip-text text-transparent"
+            >
+              GameVerse
+            </span>
+          </a>
+
+          <nav
+            class="hidden md:flex items-center gap-10 text-sm font-semibold tracking-wide"
+          >
+            <a
+              href="index.html"
+              class="relative text-[var(--fuchsia)] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[var(--fuchsia)] after:transition-all hover:after:w-full"
+              >Inicio</a
+            >
+
+            <div class="relative group">
+              <button
+                id="btnCategorias"
+                class="flex items-center gap-1 text-white/90 hover:text-[var(--fuchsia)] transition"
+              >
+                Categorías
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z"
+                  />
+                </svg>
+              </button>
+
+              <div
+                id="megaMenu"
+                class="hidden absolute left-1/2 -translate-x-1/2 mt-4 w-[90vw] max-w-[900px] bg-white dark:bg-[#121327] text-[var(--ink)] dark:text-white rounded-xl shadow-2xl border border-[var(--fuchsia)]/30 p-6"
+              >
+                <div class="grid grid-cols-2 gap-6">
+                  <div>
+                    <p
+                      class="text-xs uppercase tracking-wider text-gray-500 dark:text-gray-300 mb-2"
+                    >
+                      Explora
+                    </p>
+                    <ul class="space-y-3">
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="indie.html"
+                          >Indie / Metroidvania</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Juegos con identidad artística y mecánicas pulidas.
+                        </p>
+                      </li>
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="retro.html"
+                          >Retro / Clásicos</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Obras que definieron generaciones.
+                        </p>
+                      </li>
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="kids.html"
+                          >Kids & Chill</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Aptos para peques o sesiones relajadas.
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div
+                    class="bg-gradient-to-br from-[var(--fuchsia)] to-[var(--orange)] text-white rounded-lg p-4"
+                  >
+                    <p class="text-sm font-semibold mb-1">
+                      🎮 ¿Qué encontrarás?
+                    </p>
+                    <p class="text-xs/5 opacity-90">
+                      Filtros inteligentes, reseñas breves y una galería curada.
+                    </p>
+                    <a
+                      href="#galeria"
+                      class="inline-block mt-3 px-3 py-1.5 bg-white/15 rounded hover:bg-white/25 transition"
+                      >Ver destacados</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="#contacto"
+              class="relative text-white/90 hover:text-[var(--fuchsia)] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[var(--fuchsia)] after:transition-all hover:after:w-full"
+              >Contacto</a
+            >
+
+            <a
+              href="suscripcion.html"
+              class="px-4 py-1.5 rounded-full bg-gradient-to-r from-[var(--fuchsia)] to-[var(--orange)] text-white font-semibold shadow-[0_0_10px_var(--fuchsia)] hover:shadow-[0_0_14px_var(--orange)] transition"
+              >Notificaciones</a
+            >
+          </nav>
+
+          <button id="burger" class="md:hidden text-white">
+            <svg
+              class="w-7 h-7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden bg-[#1B1B3A] text-white border-t border-[var(--fuchsia)]/20"
+      >
+        <div class="px-4 pb-4 space-y-1 text-sm">
+          <a href="index.html" class="block py-2">Inicio</a>
+          <details class="group">
+            <summary class="py-2 cursor-pointer">Categorías</summary>
+            <div class="ml-4 space-y-1">
+              <a href="indie.html" class="block py-1">Indie / Metroidvania</a>
+              <a href="retro.html" class="block py-1">Retro / Clásicos</a>
+              <a href="kids.html" class="block py-1">Kids & Chill</a>
+            </div>
+          </details>
+          <a href="#contacto" class="block py-2">Contacto</a>
+          <a
+            href="suscripcion.html"
+            class="mt-2 block px-3 py-1 rounded bg-gradient-to-r from-[var(--fuchsia)] to-[var(--orange)] text-white text-center"
+            >Notificaciones</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main class="pt-24">
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6">
+        <nav class="text-xs text-gray-500 mt-2">
+          <a href="index.html" class="hover:text-[var(--fuchsia)]">Inicio</a> /
+          <span>Kids & Chill</span>
+        </nav>
+      </section>
+
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <h1 class="text-3xl font-extrabold text-[var(--purple)] mb-6">
+          Kids & Chill
+        </h1>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article
+            data-game="Minecraft"
+            data-genre="Sandbox"
+            data-year="2011"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img loading="lazy" src="minecraft.jpg" alt="Minecraft" />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Minecraft
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Creatividad sin límites en mundos de bloques.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Sandbox • 2011</span>
+                <button
+                  data-more='{"title": "Minecraft", "img": "Minecraft.jpg ", "short": "Creatividad sin límites en mundos de bloques.", "long": "Construcción, supervivencia y juego cooperativo educativo.", "genre": "Sandbox", "year": "2011", "platforms": "Todas", "length": "∞"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="Animal Crossing: New Horizons"
+            data-genre="Simulación, Social"
+            data-year="2020"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img
+                loading="lazy"
+                src="AnimalCrossig.png"
+                alt="Animal Crossing: New Horizons"
+              />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Animal Crossing: New Horizons
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Vida tranquila en tu isla con amigos.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Simulación, Social • 2020</span>
+                <button
+                  data-more='{"title": "Animal Crossing: New Horizons", "img": "AnimalCrossig.png", "short": "Vida tranquila en tu isla con amigos.", "long": "Decora, colecciona y disfruta eventos de temporada.", "genre": "Simulación, Social", "year": "2020", "platforms": "Switch", "length": "∞"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="Mario Kart 8 Deluxe"
+            data-genre="Carreras"
+            data-year="2017"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img
+                loading="lazy"
+                src="Mario Kart 8.jpg"
+                alt="Mario Kart 8 Deluxe"
+              />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Mario Kart 8 Deluxe
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Carreras divertidas para todas las edades.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Carreras • 2017</span>
+                <button
+                  data-more='{"title": "Mario Kart 8 Deluxe", "img": "Mario Kart 8.jpg", "short": "Carreras divertidas para todas las edades.", "long": "Circuitos creativos, multijugador local y online.", "genre": "Carreras", "year": "2017", "platforms": "Switch", "length": "∞"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div id="gameModal" class="hidden fixed inset-0 z-[60] bg-black/60 p-6">
+      <div
+        class="max-w-3xl mx-auto bg-white dark:bg-[#121327] text-[var(--ink)] dark:text-white rounded-2xl p-6 relative"
+      >
+        <button
+          data-close
+          class="absolute top-3 right-3 text-gray-500 hover:text-black dark:hover:text-white"
+        >
+          &times;
+        </button>
+        <h3 id="modalTitle" class="text-2xl font-bold mb-4"></h3>
+        <div
+          id="modalBody"
+          class="prose prose-sm max-w-none dark:prose-invert"
+        ></div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

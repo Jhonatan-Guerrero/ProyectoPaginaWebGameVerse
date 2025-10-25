@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inicio · GameVerse</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.10/dist/tailwind.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body
+    class="bg-[var(--porcelain)] text-[var(--ink)] dark:bg-[#0e0f1a] dark:text-white"
+  >
+    <div class="gv-bg" aria-hidden="true">
+      <div class="gv-sheen"></div>
+    </div>
+    <header
+      class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[#1B1B3A]/95 dark:bg-[#0e0f1a]/80 shadow-lg border-b border-[var(--fuchsia)]/20"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <!-- Logo -->
+          <a
+            href="index.html"
+            class="flex items-center gap-2 group transition-transform hover:scale-105"
+          >
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/3408/3408599.png"
+              alt="logo"
+              class="w-8 h-8 drop-shadow-[0_0_6px_var(--fuchsia)] group-hover:drop-shadow-[0_0_10px_var(--orange)] transition"
+            />
+            <span
+              class="text-2xl font-extrabold bg-gradient-to-r from-[var(--fuchsia)] to-[var(--orange)] bg-clip-text text-transparent"
+            >
+              GameVerse
+            </span>
+          </a>
+
+          <!-- Navbar -->
+          <nav
+            class="hidden md:flex items-center gap-10 text-sm font-semibold tracking-wide"
+          >
+            <a
+              href="index.html"
+              class="relative text-[var(--fuchsia)] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[var(--fuchsia)] after:transition-all hover:after:w-full"
+            >
+              Inicio
+            </a>
+
+            <div class="relative group">
+              <button
+                id="btnCategorias"
+                class="flex items-center gap-1 text-white/90 hover:text-[var(--fuchsia)] transition"
+              >
+                Categorías
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z"
+                  />
+                </svg>
+              </button>
+
+              <div
+                id="megaMenu"
+                class="hidden absolute left-1/2 -translate-x-1/2 mt-4 w-[90vw] max-w-[900px] bg-white dark:bg-[#121327] text-[var(--ink)] dark:text-white rounded-xl shadow-2xl border border-[var(--fuchsia)]/30 p-6"
+              >
+                <div class="grid grid-cols-2 gap-6">
+                  <div>
+                    <p
+                      class="text-xs uppercase tracking-wider text-gray-500 dark:text-gray-300 mb-2"
+                    >
+                      Explora
+                    </p>
+                    <ul class="space-y-3">
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="indie.html"
+                          >Indie / Metroidvania</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Juegos con identidad artística y mecánicas pulidas.
+                        </p>
+                      </li>
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="retro.html"
+                          >Retro / Clásicos</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Obras que definieron generaciones.
+                        </p>
+                      </li>
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="kids.html"
+                          >Kids & Chill</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Aptos para peques o sesiones relajadas.
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div
+                    class="bg-gradient-to-br from-[var(--fuchsia)] to-[var(--orange)] text-white rounded-lg p-4"
+                  >
+                    <p class="text-sm font-semibold mb-1">
+                      🎮 ¿Qué encontrarás?
+                    </p>
+                    <p class="text-xs/5 opacity-90">
+                      Filtros inteligentes, reseñas breves y una galería curada
+                      por verdaderos gamers.
+                    </p>
+                    <a
+                      href="#galeria"
+                      class="inline-block mt-3 px-3 py-1.5 bg-white/15 rounded hover:bg-white/25 transition"
+                      >Ver destacados</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="#sobre"
+              class="relative text-white/90 hover:text-[var(--fuchsia)] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[var(--fuchsia)] after:transition-all hover:after:w-full"
+            >
+              Sobre mí
+            </a>
+            <a
+              href="#contacto"
+              class="relative text-white/90 hover:text-[var(--fuchsia)] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[var(--fuchsia)] after:transition-all hover:after:w-full"
+            >
+              Contacto
+            </a>
+            <a
+              href="suscripcion.html"
+              class="px-4 py-1.5 rounded-full bg-gradient-to-r from-[var(--fuchsia)] to-[var(--orange)] text-white font-semibold shadow-[0_0_10px_var(--fuchsia)] hover:shadow-[0_0_14px_var(--orange)] transition"
+            >
+              Notificaciones
+            </a>
+          </nav>
+
+          <button id="burger" class="md:hidden text-white">
+            <svg
+              class="w-7 h-7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden bg-[#1B1B3A] text-white border-t border-[var(--fuchsia)]/20"
+      >
+        <div class="px-4 pb-4 space-y-1 text-sm">
+          <a href="index.html" class="block py-2">Inicio</a>
+          <details class="group">
+            <summary class="py-2 cursor-pointer">Categorías</summary>
+            <div class="ml-4 space-y-1">
+              <a href="indie.html" class="block py-1">Indie / Metroidvania</a>
+              <a href="retro.html" class="block py-1">Retro / Clásicos</a>
+              <a href="kids.html" class="block py-1">Kids & Chill</a>
+            </div>
+          </details>
+          <a href="#sobre" class="block py-2">Sobre mí</a>
+          <a href="#contacto" class="block py-2">Contacto</a>
+          <a
+            href="suscripcion.html"
+            class="mt-2 block px-3 py-1 rounded bg-gradient-to-r from-[var(--fuchsia)] to-[var(--orange)] text-white text-center"
+          >
+            Notificaciones
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="relative z-10 pt-24">
+      <section class="text-center px-6 py-14">
+        <h1 class="text-4xl md:text-6xl font-extrabold text-[var(--purple)]">
+          Mis videojuegos recomendados
+        </h1>
+        <p
+          class="max-w-2xl mx-auto mt-4 text-lg text-[var(--purple)] dark:text-[var(--blue-card)]"
+        >
+          Mundos increíbles, combates épicos y narrativas memorables. Esta es
+          una selección para todo tipo de jugadores.
+        </p>
+
+        <div class="mt-8 max-w-5xl mx-auto">
+          <!-- Buscador -->
+          <div class="relative">
+            <label for="inputSearch" class="sr-only">Buscar juegos</label>
+            <input
+              id="inputSearch"
+              type="search"
+              placeholder="Buscar por título, género o año…"
+              class="w-full rounded-full pl-5 pr-12 py-3 bg-[#121327] text-white placeholder-white placeholder-opacity-100 border border-gray-300 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-[var(--fuchsia)]"
+            />
+            <!-- icono -->
+            <span class="absolute right-4 top-1/2 -translate-y-1/2 opacity-70">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-5 h-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-4.35-4.35M16.5 10.75a5.75 5.75 0 11-11.5 0 5.75 5.75 0 01111.5 0z"
+                />
+              </svg>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="galeria"
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20"
+      >
+        <h2
+          class="text-2xl font-bold text-[var(--fuchsia)] mb-6 flex items-center gap-2"
+        >
+          🎮 Galería de Juegos
+        </h2>
+        <div id="cardsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article
+            data-game="Red Dead Redemption 2"
+            data-genre="Acción, Aventura"
+            data-year="2018"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img
+                loading="lazy"
+                src="red dead.jpg"
+                alt="Red Dead Redemption 2"
+              />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Red Dead Redemption 2
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Una historia épica del Viejo Oeste con una narrativa profunda y
+                un mundo abierto impresionante.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Acción, Aventura • 2018</span>
+                <button
+                  data-more='{"title": "Red Dead Redemption 2", "img": "red dead.jpg", "short": "Una historia épica del Viejo Oeste con una narrativa profunda y un mundo abierto impresionante.", "long": "Desarrollado por Rockstar Games, ofrece una campaña cinematográfica y un mundo vivo: caza, campamentos, trenes, y decisiones morales.", "genre": "Acción, Aventura", "year": "2018", "platforms": "PS4, Xbox One, PC", "length": "50-80 h"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="Hollow Knight"
+            data-genre="Metroidvania, Indie"
+            data-year="2017"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img loading="lazy" src="Hollow_Knight.png" alt="Hollow Knight" />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Hollow Knight
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Metroidvania con arte dibujado a mano y jefes memorables.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Metroidvania, Indie • 2017</span>
+                <button
+                  data-more='{
+    "title": "Hollow Knight",
+    "img": "Hollow_Knight.png",
+    "short": "Metroidvania con arte dibujado a mano y jefes memorables.",
+    "long": "Team Cherry logró un mapa interconectado exquisito, con combate preciso y una banda sonora atmosférica inolvidable.",
+    "genre": "Metroidvania, Indie",
+    "year": "2017",
+    "platforms": "PC, Switch, PS4, Xbox",
+    "length": "30-50 h"
+  }'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="Hollow Knight: Silksong"
+            data-genre="Metroidvania, Indie"
+            data-year="TBA"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img
+                loading="lazy"
+                src="https://cdn.akamai.steamstatic.com/steam/apps/1030300/header.jpg"
+                alt="Hollow Knight: Silksong"
+              />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Hollow Knight: Silksong
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Secuela esperada con una protagonista ágil y nuevas regiones.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Metroidvania, Indie • TBA</span>
+                <button
+                  data-more='{"title": "Hollow Knight: Silksong", "img": "https://cdn.akamai.steamstatic.com/steam/apps/1030300/header.jpg", "short": "Secuela esperada con una protagonista ágil y nuevas regiones.", "long": "Controla a Hornet en un reino desconocido, con una movilidad acrobática y herramientas de caza únicas.", "genre": "Metroidvania, Indie", "year": "TBA", "platforms": "TBA", "length": "TBA"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="The Legend of Zelda: Breath of the Wild"
+            data-genre="Aventura, Mundo Abierto"
+            data-year="2017"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img
+                loading="lazy"
+                src="Zelda_Breadth.jpg"
+                alt="The Legend of Zelda: Breath of the Wild"
+              />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                The Legend of Zelda: Breath of the Wild
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Un mundo abierto que invita a la curiosidad y la
+                experimentación.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Aventura, Mundo Abierto • 2017</span>
+                <button
+                  data-more='{
+          "title": "The Legend of Zelda: Breath of the Wild",
+          "img": "Zelda_Breadth.jpg",
+          "short": "Un mundo abierto que invita a la curiosidad y la experimentación.",
+          "long": "Nintendo redefinió la exploración: clima, física y libertad total para resolver santuarios y desafíos.",
+          "genre": "Aventura, Mundo Abierto",
+          "year": "2017",
+          "platforms": "Nintendo Switch, Wii U",
+          "length": "50-100 h"
+        }'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="The Last of Us (Parte 1)"
+            data-genre="Acción, Aventura"
+            data-year="2013 / Remake 2022"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img
+                loading="lazy"
+                src="the last.jpeg"
+                alt="The Last of Us (Parte 1)"
+              />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                The Last of Us (Parte 1)
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Viaje emocional y brutal con personajes inolvidables.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Acción, Aventura • 2013 / Remake 2022</span>
+                <button
+                  data-more='{"title": "The Last of Us (Parte 1)",
+                  "img": "the last.jpeg",
+                  "short": "Viaje emocional y brutal con personajes inolvidables.", "long": "Naughty Dog entrega sigilo, supervivencia y una historia que te rompe y te reconstruye.", "genre": "Acción, Aventura", "year": "2013 / Remake 2022", "platforms": "PS5, PC (remake)", "length": "15-20 h"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="The Legend of Zelda: Ocarina of Time"
+            data-genre="Aventura"
+            data-year="1998"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img
+                loading="lazy"
+                src="ZeldaOcarinaOfTime.jpg"
+                alt="The Legend of Zelda: Ocarina of Time"
+              />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                The Legend of Zelda: Ocarina of Time
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Clásico atemporal que definió la aventura 3D.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Aventura • 1998</span>
+                <button
+                  data-more='{"title": "The Legend of Zelda: Ocarina of Time", 
+                  "img": "ZeldaOcarinaOfTime.jpg", "short": "Clásico atemporal que definió la aventura 3D.", "long": "Mecánicas de viaje temporal, mazmorras icónicas y música inolvidable.", "genre": "Aventura", "year": "1998", "platforms": "N64, 3DS, Switch (NSO)", "length": "20-30 h"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="Elden Ring"
+            data-genre="Action RPG"
+            data-year="2022"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img loading="lazy" src="elden ring.jpg" alt="Elden Ring" />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Elden Ring
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Exploración libre, combates exigentes y lore críptico.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Action RPG • 2022</span>
+                <button
+                  data-more='{"title": "Elden Ring", "img": "elden ring.jpg", "short": "Exploración libre, combates exigentes y lore críptico.", "long": "De FromSoftware y George R. R. Martin, un mundo interconectado con jefes colosales y builds flexibles.", "genre": "Action RPG", "year": "2022", "platforms": "PS4/5, Xbox, PC", "length": "60-120 h"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="Half-Life 2"
+            data-genre="FPS"
+            data-year="2004"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img loading="lazy" src="half life.jpg" alt="Half-Life 2" />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Half-Life 2
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                FPS revolucionario con física avanzada y narrativa ambiental.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>FPS • 2004</span>
+                <button
+                  data-more='{"title": "Half-Life 2", "img": "half life.jpgh", "short": "FPS revolucionario con física avanzada y narrativa ambiental.", "long": "Valve elevó el diseño de niveles con el motor Source, secuencias memorables y un ritmo perfecto.", "genre": "FPS", "year": "2004", "platforms": "PC, Xbox", "length": "12-16 h"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="Celeste"
+            data-genre="Plataformas, Indie"
+            data-year="2018"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img loading="lazy" src="Celeste.png" alt="Celeste" />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Celeste
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Plataformas de precisión con un mensaje poderoso.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Plataformas, Indie • 2018</span>
+                <button
+                  data-more='{"title": "Celeste", "img": "Celeste.png", "short": "Plataformas de precisión con un mensaje poderoso.", "long": "Desafío pulido y accesible, con assist mode y una historia sobre superación personal.", "genre": "Plataformas, Indie", "year": "2018", "platforms": "PC, Switch, PS4, Xbox", "length": "8-12 h"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            data-game="Stardew Valley"
+            data-genre="Simulación, Relax"
+            data-year="2016"
+            class="bg-white dark:bg-[#141532] rounded-2xl shadow-sm card-zoom overflow-hidden"
+          >
+            <div class="media">
+              <img
+                loading="lazy"
+                src="Stardey Valley.jpg"
+                alt="Stardew Valley"
+              />
+            </div>
+            <div class="p-5">
+              <h4
+                class="text-xl font-extrabold text-[var(--purple)] dark:text-[var(--orange)] mb-1"
+              >
+                Stardew Valley
+              </h4>
+              <p class="text-sm text-gray-600 dark:text-gray-300">
+                Granja, amistad y relax interminable.
+              </p>
+              <div
+                class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-300"
+              >
+                <span>Simulación, Relax • 2016</span>
+                <button
+                  data-more='{"title": "Stardew Valley",
+                   "img": "Stardey Valley.jpg", "short": "Granja, amistad y relax interminable.", "long": "Cosecha, pesca, minería y vínculos con el pueblo. Uno de los indies más queridos.", "genre": "Simulación, Relax", "year": "2016", "platforms": "PC, Switch, PS, Xbox, Mobile", "length": "∞"}'
+                  class="px-3 py-1 rounded-full bg-[var(--fuchsia)] text-white hover:opacity-90"
+                >
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="sobre"
+        class="bg-[#1B1B3A] dark:bg-[#0d0e19] text-white py-16"
+      >
+        <div class="max-w-5xl mx-auto px-6 text-center">
+          <h3 class="text-3xl font-bold text-[var(--orange)] mb-4">
+            Sobre el proyecto
+          </h3>
+          <p class="text-lg/7 opacity-95">
+            GameVerse es un espacio para recomendar juegos sin ruido: tarjetas
+            claras, reseñas al grano y filtros útiles. Si amas explorar, aquí
+            encontrarás tu próxima aventura.
+          </p>
+        </div>
+      </section>
+
+      <section id="contacto" class="py-16 text-center">
+        <h3 class="text-3xl font-bold text-[var(--purple)] mb-2">
+          ¿Tienes una recomendación?
+        </h3>
+        <p class="text-[#0d0e19] mb-6">
+          Escríbeme y la evaluamos para la próxima actualización.
+        </p>
+        <a class="px-6 py-3 bg-[var(--fuchsia)] text-white rounded-full"
+          >Enviar correo</a
+        >
+      </section>
+    </main>
+
+    <!-- Modal -->
+    <div
+      id="gameModal"
+      class="hidden fixed inset-0 z-[60] bg-black/60 p-4 sm:p-6"
+    >
+      <div
+        class="modal-content max-w-3xl w-full mx-auto bg-white dark:bg-[#121327] text-[var(--ink)] dark:text-white rounded-2xl p-4 sm:p-6 relative overflow-auto"
+      >
+        <button
+          data-close
+          class="absolute top-3 right-3 text-gray-500 hover:text-black dark:hover:text-white text-xl"
+        >
+          &times;
+        </button>
+        <h3
+          id="modalTitle"
+          class="text-xl sm:text-2xl font-bold mb-4 pr-8"
+        ></h3>
+
+        <div
+          id="modalBody"
+          class="prose prose-sm max-w-none dark:prose-invert"
+        ></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suscripción · GameVerse</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.10/dist/tailwind.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body
+    class="bg-[var(--porcelain)] text-[var(--ink)] dark:bg-[#0e0f1a] dark:text-white"
+  >
+    <header
+      class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[#1B1B3A]/95 dark:bg-[#0e0f1a]/80 shadow-lg border-b border-[var(--fuchsia)]/20"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <!-- Logo -->
+          <a
+            href="index.html"
+            class="flex items-center gap-2 group transition-transform hover:scale-105"
+          >
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/3408/3408599.png"
+              alt="GameVerse"
+              class="w-8 h-8 drop-shadow-[0_0_6px_var(--fuchsia)] group-hover:drop-shadow-[0_0_10px_var(--orange)] transition"
+            />
+            <span
+              class="text-2xl font-extrabold bg-gradient-to-r from-[var(--fuchsia)] to-[var(--orange)] bg-clip-text text-transparent"
+              >GameVerse</span
+            >
+          </a>
+
+          <nav
+            class="hidden md:flex items-center gap-10 text-sm font-semibold tracking-wide"
+          >
+            <a
+              href="index.html"
+              class="relative text-white/90 hover:text-[var(--fuchsia)]"
+              >Inicio</a
+            >
+
+            <div class="relative group">
+              <button
+                id="btnCategorias"
+                class="flex items-center gap-1 text-white/90 hover:text-[var(--fuchsia)] transition"
+              >
+                Categorías
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                  <path
+                    d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z"
+                  />
+                </svg>
+              </button>
+
+              <div
+                id="megaMenu"
+                class="hidden absolute left-1/2 -translate-x-1/2 mt-4 w-[90vw] max-w-[900px] bg-white dark:bg-[#121327] text-[var(--ink)] dark:text-white rounded-xl shadow-2xl border border-[var(--fuchsia)]/30 p-6 z-[60]"
+              >
+                <div class="grid grid-cols-2 gap-6">
+                  <div>
+                    <p
+                      class="text-xs uppercase tracking-wider text-gray-500 dark:text-gray-300 mb-2"
+                    >
+                      Explora
+                    </p>
+                    <ul class="space-y-3">
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="indie.html"
+                          >Indie / Metroidvania</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Juegos con identidad artística y mecánicas pulidas.
+                        </p>
+                      </li>
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="retro.html"
+                          >Retro / Clásicos</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Obras que definieron generaciones.
+                        </p>
+                      </li>
+                      <li>
+                        <a
+                          class="hover:text-[var(--fuchsia)] font-medium"
+                          href="kids.html"
+                          >Kids & Chill</a
+                        >
+                        <p class="text-xs text-gray-500">
+                          Aptos para peques o sesiones relajadas.
+                        </p>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div
+                    class="bg-gradient-to-br from-[var(--fuchsia)] to-[var(--orange)] text-white rounded-lg p-4"
+                  >
+                    <p class="text-sm font-semibold mb-1">
+                      🎮 ¿Qué encontrarás?
+                    </p>
+                    <p class="text-xs/5 opacity-90">
+                      Filtros inteligentes, reseñas cortas y una galería curada
+                      por verdaderos gamers.
+                    </p>
+                    <a
+                      href="index.html#galeria"
+                      class="inline-block mt-3 px-3 py-1.5 bg-white/15 rounded hover:bg-white/25 transition"
+                      >Ver destacados</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="index.html#contacto"
+              class="relative text-white/90 hover:text-[var(--fuchsia)]"
+              >Contacto</a
+            >
+
+            <span
+              class="px-4 py-1.5 rounded-full bg-gradient-to-r from-[var(--fuchsia)] to-[var(--orange)] text-white font-semibold shadow-[0_0_10px_var(--fuchsia)]"
+              >Notificaciones</span
+            >
+          </nav>
+
+          <button id="burger" class="md:hidden text-white">
+            <svg
+              class="w-7 h-7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden bg-[#1B1B3A] text-white border-t border-[var(--fuchsia)]/20"
+      >
+        <div class="px-4 pb-4 space-y-1 text-sm">
+          <a href="index.html" class="block py-2">Inicio</a>
+          <details class="group">
+            <summary class="py-2 cursor-pointer">Categorías</summary>
+            <div class="ml-4 space-y-1">
+              <a href="indie.html" class="block py-1">Indie / Metroidvania</a>
+              <a href="retro.html" class="block py-1">Retro / Clásicos</a>
+              <a href="kids.html" class="block py-1">Kids & Chill</a>
+            </div>
+          </details>
+          <a href="index.html#contacto" class="block py-2">Contacto</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="pt-24">
+      <section class="max-w-5xl mx-auto px-6 py-12">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-[var(--purple)]">
+          Recibe notificaciones y novedades
+        </h1>
+        <p class="mt-2 text-[var(--purple)]/90 dark:text-[var(--blue-card)]">
+          Suscríbete para recibir reseñas nuevas, lanzamientos y selecciones por
+          categoría. Puedes cancelar cuando quieras.
+        </p>
+
+        <form
+          class="mt-8 rounded-2xl border border-white/40 dark:border-white/10 bg-white/70 dark:bg-[#121327]/60 backdrop-blur-md shadow-xl"
+        >
+          <div class="p-6 md:p-8 grid md:grid-cols-2 gap-5">
+            <div>
+              <label class="text-sm font-semibold">Nombre</label>
+              <input
+                type="text"
+                placeholder="Tu nombre"
+                class="mt-1 w-full rounded-xl px-4 py-3 bg-white/70 dark:bg-[#0f1026] border border-white/40 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-[var(--fuchsia)]"
+              />
+            </div>
+
+            <div>
+              <label class="text-sm font-semibold">Correo</label>
+              <input
+                type="email"
+                placeholder="tucorreo@example.com"
+                class="mt-1 w-full rounded-xl px-4 py-3 bg-white/70 dark:bg-[#0f1026] border border-white/40 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-[var(--fuchsia)]"
+                required
+              />
+            </div>
+
+            <fieldset class="md:col-span-2">
+              <legend class="text-sm font-semibold mb-2">
+                Categorías de interés
+              </legend>
+              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-y-2">
+                <label class="inline-flex items-center gap-2">
+                  <input type="checkbox" class="accent-[var(--fuchsia)]" />
+                  Indie / Metroidvania
+                </label>
+                <label class="inline-flex items-center gap-2">
+                  <input type="checkbox" class="accent-[var(--fuchsia)]" />
+                  Retro / Clásicos
+                </label>
+                <label class="inline-flex items-center gap-2">
+                  <input type="checkbox" class="accent-[var(--fuchsia)]" /> Kids
+                  & Chill
+                </label>
+                <label class="inline-flex items-center gap-2">
+                  <input type="checkbox" class="accent-[var(--fuchsia)]" /> AAA
+                  / Mundo abierto
+                </label>
+                <label class="inline-flex items-center gap-2">
+                  <input type="checkbox" class="accent-[var(--fuchsia)]" />
+                  Souls-like / Action RPG
+                </label>
+                <label class="inline-flex items-center gap-2">
+                  <input type="checkbox" class="accent-[var(--fuchsia)]" /> FPS
+                </label>
+              </div>
+            </fieldset>
+
+            <div>
+              <label class="text-sm font-semibold">Frecuencia</label>
+              <select
+                class="mt-1 w-full rounded-xl px-4 py-3 bg-[#121327] text-white border border-white/10 focus:outline-none focus:ring-2 focus:ring-[var(--fuchsia)]"
+              >
+                <option>Mensual</option>
+                <option>Quincenal</option>
+                <option>Semanal</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="text-sm font-semibold">Formato</label>
+              <select
+                class="mt-1 w-full rounded-xl px-4 py-3 bg-[#121327] text-white border border-white/10 focus:outline-none focus:ring-2 focus:ring-[var(--fuchsia)]"
+              >
+                <option>Resumen (recomendado)</option>
+                <option>Completo</option>
+                <option>Sólo lanzamientos</option>
+              </select>
+            </div>
+
+            <label class="md:col-span-2 inline-flex items-start gap-2 text-sm">
+              <input type="checkbox" class="mt-1 accent-[var(--fuchsia)]" />
+              <span
+                >Acepto recibir correos de GameVerse y puedo cancelar cuando
+                desee.</span
+              >
+            </label>
+          </div>
+
+          <div class="px-6 md:px-8 pb-6 md:pb-8 flex items-center gap-3">
+            <button
+              type="submit"
+              class="px-5 py-3 rounded-full bg-[var(--fuchsia)] hover:bg-[#c71585] text-white font-semibold shadow-[0_10px_25px_-10px_rgba(199,21,133,.6)] transition"
+            >
+              Suscribirme
+            </button>
+            <a
+              href="index.html"
+              class="px-5 py-3 rounded-full bg-white dark:bg-[#121327] border border-gray-300 dark:border-white/10"
+              >Volver</a
+            >
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script>
+      const burger = document.getElementById("burger");
+      const mobileMenu = document.getElementById("mobileMenu");
+      burger &&
+        burger.addEventListener("click", () =>
+          mobileMenu.classList.toggle("hidden")
+        );
+
+      const catBtn = document.getElementById("btnCategorias");
+      const mega = document.getElementById("megaMenu");
+      if (catBtn && mega) {
+        catBtn.addEventListener("mouseenter", () =>
+          mega.classList.remove("hidden")
+        );
+        catBtn.addEventListener("focus", () => mega.classList.remove("hidden"));
+        mega.addEventListener("mouseleave", () => mega.classList.add("hidden"));
+      }
+    </script>
+  </body>
+</html>
